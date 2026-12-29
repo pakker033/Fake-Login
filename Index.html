@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto experimental de uma interface de login fictícia para praticar HTML, CSS e JavaScript.">
+  <title>Fake Login | Demonstração</title>
+  <link rel="stylesheet" href="paint.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="login-card" aria-labelledby="page-title">
+      <div class="brand-mark" aria-hidden="true">FL</div>
+      <p class="eyebrow">PROJETO EXPERIMENTAL</p>
+      <h1 id="page-title">Bem-vindo de volta</h1>
+      <p class="subtitle">Entre com seus dados fictícios para testar a interface.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="off" required>
+          <small class="field-error" id="email-error"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Senha de demonstração</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Digite uma senha fictícia" autocomplete="off" required>
+            <button class="toggle-password" id="toggle-password" type="button" aria-label="Mostrar senha">Mostrar</button>
+          </div>
+          <small class="field-error" id="password-error"></small>
+        </div>
+
+        <button class="submit-button" type="submit">Entrar</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="demo-note">
+        <strong>Somente demonstração</strong>
+        <span>Este formulário não autentica usuários, não envia dados e não salva senhas. Não use credenciais reais.</span>
+      </div>
+    </section>
+    <footer>Feito para praticar HTML, CSS e JavaScript.</footer>
+  </main>
+</body>
+</html>
